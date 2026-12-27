@@ -1,28 +1,29 @@
 <div align="center">
 
 <a href="https://www.linkedin.com/in/abdullahmaqboolahmed/">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00ff41,100:0d1117&height=200&section=header&text=Abdullah%20Maqbool&fontSize=50&fontColor=00ff41&animation=fadeIn&fontAlignY=38&desc=Penetration%20Testing%20Engineer%20%7C%20Ethical%20Hacker%20%7C%20CTF%20Player&descAlignY=58&descColor=ffffff" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00ff41,100:0d1117&height=200&section=header&text=Abdullah%20Maqbool&fontSize=50&fontColor=00ff41&animation=fadeIn&fontAlignY=38&desc=Cybersecurity%20Officer%20%7C%20Penetration%20Tester%20%7C%20CTF%20Player&descAlignY=58&descColor=ffffff" />
 </a>
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=Penetration+Testing+Engineer+%40TISS;Top+1%25+%40TryHackMe+%7C+HTB+Player;Black+Hat+Qualifier+%26+Finalist;CTF+Champion+%7C+Security+Researcher;Bug+Bounty+Hunter+%7C+Red+Teamer)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=Cybersecurity+Officer+%40+Concept+Combined;Top+1%25+%40TryHackMe+%7C+HTB+Player;Black+Hat+Qualifier+%26+Finalist;CTF+Champion+%7C+Security+Researcher;Bug+Bounty+Hunter+%7C+Red+Teamer)](https://git.io/typing-svg)
 
 <br/>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/abdullahmaqboolahmed/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://github.com/AbdullahMaqbool22"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/></a>
   <a href="https://tryhackme.com/p/trixycon"><img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white"/></a>
   <a href="https://profile.hackthebox.com/profile/019cfd26-c07e-7114-a8f1-c1d5a222851f"><img src="https://img.shields.io/badge/HackTheBox-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black"/></a>
   <a href="https://www.upwork.com/freelancers/~01bfe8eb3bbb8b493b"><img src="https://img.shields.io/badge/Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white"/></a>
+  <a href="https://www.fiverr.com/abdullahm228?public_mode=true"><img src="https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white"/></a>
   <a href="mailto:abdullahmaqbool08@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://abdullahmaqbool22.github.io/"><img src="https://img.shields.io/badge/Portfolio-0f766e?style=for-the-badge&logo=githubpages&logoColor=white"/></a>
+  <a href="https://twitter.com/AbdullahM228"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"/></a>
+  <a href="https://linktr.ee/abdullahmaqbool22"><img src="https://img.shields.io/badge/Linktree-39E09B?style=for-the-badge&logo=linktree&logoColor=white"/></a>
 </p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=AbdullahMaqbool22&label=Profile%20Views&color=00ff41&style=flat-square" />
-  <img src="https://img.shields.io/badge/Upwork-Top%2010%25%20Freelancer-6FDA44?style=flat-square&logo=upwork&logoColor=white" />
-  <img src="https://img.shields.io/badge/TryHackMe-Top%201%25%20Global-red?style=flat-square&logo=tryhackme&logoColor=white" />
 </p>
 
 </div>
@@ -35,16 +36,11 @@
 ┌──(abdullah㉿kali)-[~]
 └─$ whoami
 
-  ⚔️  Penetration Testing Engineer @ Trillium Information Security Systems (TISS)
+  ⚔️  Cybersecurity Officer @ Concept Combined Group, Kuwait
+  🔍  60+ VAPT and security review engagements
   🎓  BS Cyber Security Graduate @ COMSATS University Islamabad
-  🏆  Black Hat MEA 2025 — Qualifier & Finalist
-  🥉  Pakistan Cyber Security Challenge — 3rd Position (Student Scoreboard)
-  🎯  Ignite Cyber Security Hackathon — 8th Position
-  🌍  Top 1% Globally @ TryHackMe | Active HTB Player
-  💼  Top 10% Freelancer on Upwork | 100% Job Success Score
   🔴  Red Team | Web/Mobile/API Pentester | CTF Player & Creator
-  ✍️  Cyber Security Writer @ Medium
-  📍  Islamabad, Pakistan
+  📍  Farwaniyah, Kuwait
 ```
 
 ---
@@ -158,16 +154,38 @@
 
 ---
 
+## 💼 Experience
+
+| Role | Organisation | Period |
+|---|---|---|
+| **Cybersecurity Officer** | Concept Combined Group, Kuwait | Dec 2026 – Present |
+| **Penetration Testing Engineer** | Trillium Information Security Systems | Dec 2025 – Dec 2026 |
+| Internal Audit & Risk Compliance Intern | KPMG Al-Qenae & Partners, Kuwait | Nov – Dec 2026 |
+| Visiting Instructor | ICSA, Kuwait | Jul – Dec 2026 |
+| Penetration Tester Intern | Trillium Information Security Systems | Nov – Dec 2025 |
+| Penetration Testing Intern | Futaq Sec (remote) | Jun – Aug 2024 |
+| IT Intern | CSCEC | Jun – Aug 2023 |
+
+---
+
+## 🚀 Featured Projects
+
+- 🦅 **[FalconScan](https://github.com/AbdullahMaqbool22/FalconScan)** — open-source Android APK security analyser; 15+ vulnerability classes, 90% accuracy confirmed on 250 APKs
+- 🧠 **T3LIM** — AI Engineering & Solutions Lead; designing an Arabic-first adaptive learning platform
+
+---
+
 ## <img src="https://i.postimg.cc/fy9yGZK3/competitive-programmer.gif" width="3%"> Achievements & CTF Hall of Fame
 
 ```
 🎖️  Black Hat MEA 2025               — Qualifier & Finalist
-🥇  NUST MCS CTF                     — Winner
+🥇  NUST MCS CTF 2026                — Winner
+🏅  Nexus Defenders CTF 2026         — Top 3 (30/30 solved)
 🥇  CUI Techfest CTF 2025            — Winner
 🥇  BizzTech 2024                    — Winner
 🥉  Pakistan Cyber Security Challenge — 3rd Position (Student Scoreboard) 2024
 🎯  Ignite Cyber Security Hackathon  — 8th Position (Finalist) 2024
-🐛  NADRA Bug Bounty                 — Participant 2026
+🐛  NADRA Bug Bounty                 — 5 valid vulnerabilities
 🥇  Ignite NTF Workshop 2024         — Advanced Track Winner
 🥇  Ignite NTF Workshop 2024         — Beginner Track Winner
 🎯  NasCon 2025                      — Finalist
@@ -202,7 +220,7 @@
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AbdullahMaqbool22&theme=chartreuse-dark&hide_border=true&background=0d1117&ring=00ff41&fire=00ff41&currStreakLabel=00ff41"/>
+  <img src="https://streak-stats.demolab.com/?user=AbdullahMaqbool22&theme=chartreuse-dark&hide_border=true&background=0d1117&ring=00ff41&fire=00ff41&currStreakLabel=00ff41"/>
 </div>
 
 > **Note:** Top languages reflects public repo content, not overall skill level.
@@ -216,8 +234,6 @@
 </p>
 -->
 <p align="left">
-  <a href="https://tryhackme.com/p/trixycon"><img src="https://img.shields.io/badge/TryHackMe-trixycon-212C42?style=for-the-badge&logo=tryhackme&logoColor=white"/></a>
-  <a href="https://profile.hackthebox.com/profile/019cfd26-c07e-7114-a8f1-c1d5a222851f"><img src="https://img.shields.io/badge/HackTheBox-Profile-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black"/></a>
   <a href="https://play.picoctf.org/users/trixycon"><img src="https://img.shields.io/badge/picoCTF-trixycon-4B9CD3?style=for-the-badge&logo=pico&logoColor=white"/></a>
   <a href="https://flagyard.com/profile/trixycon"><img src="https://img.shields.io/badge/FlagYard-trixycon-FF4500?style=for-the-badge&logo=flag&logoColor=white"/></a>
   <a href="https://www.leetcode.com/AbdullahM22"><img src="https://img.shields.io/badge/LeetCode-AbdullahM22-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
@@ -245,10 +261,8 @@
 
 ## <img src="https://i.postimg.cc/cLDn0tX8/contact-with-me.gif" width="3%"> Community & Content
 
-- ✍️ **Cyber Security Writer** — [Medium](https://medium.com/@abdullahmaqbool08) | Writing walkthroughs, research & security insights
-- 🐙 **Open-Source Contributor** — [GitHub](https://github.com/AbdullahMaqbool22) | Active since Mar 2023
+- ✍️ **Cyber Security Writer** — [My Blog](https://abdullahmaqbool22.github.io) | Writing walkthroughs, research & security insights
 - 🚩 **CTF Challenge Creator** — Freelance | Designing real-world security challenges
-- 🔗 **Links** — [Linktree](https://linktr.ee/abdullahmaqbool22) | [Portfolio](https://abdullahmaqbool.w3spaces.com)
 
 ---
 
@@ -259,15 +273,6 @@
 ---
 
 <div align="center">
-
-### <img src="https://i.postimg.cc/cLDn0tX8/contact-with-me.gif" width="3%"> Connect With Me
-
-<a href="https://twitter.com/AbdullahM228"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/abdullahmaqboolahmed/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:abdullahmaqbool08@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://linktr.ee/abdullahmaqbool22"><img src="https://img.shields.io/badge/Linktree-39E09B?style=for-the-badge&logo=linktree&logoColor=white"/></a>
-
-<br/><br/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00ff41,100:0d1117&height=120&section=footer&text=HackTheHellUp!&fontSize=30&fontColor=00ff41&animation=fadeIn"/>
 
