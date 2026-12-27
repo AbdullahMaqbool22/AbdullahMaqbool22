@@ -161,7 +161,7 @@
 | **Cybersecurity Officer** | Concept Combined Group, Kuwait | Dec 2026 – Present |
 | **Penetration Testing Engineer** | Trillium Information Security Systems | Dec 2025 – Dec 2026 |
 | Internal Audit & Risk Compliance Intern | KPMG Al-Qenae & Partners, Kuwait | Nov – Dec 2026 |
-| Visiting Instructor | ICSA, Kuwait | Jul – Dec 2026 |
+| Visiting Instructor CyberSecurity | ICSA, Kuwait | Jul – Dec 2026 |
 | Penetration Tester Intern | Trillium Information Security Systems | Nov – Dec 2025 |
 | Penetration Testing Intern | Futaq Sec (remote) | Jun – Aug 2024 |
 | IT Intern | CSCEC | Jun – Aug 2023 |
