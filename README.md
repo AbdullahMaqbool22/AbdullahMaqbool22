@@ -17,7 +17,7 @@
   <a href="https://www.upwork.com/freelancers/~01bfe8eb3bbb8b493b"><img src="https://img.shields.io/badge/Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white"/></a>
   <a href="https://www.fiverr.com/abdullahm228?public_mode=true"><img src="https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white"/></a>
   <a href="mailto:abdullahmaqbool08@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://abdullahmaqbool22.github.io/"><img src="https://img.shields.io/badge/Portfolio-0f766e?style=for-the-badge&logo=githubpages&logoColor=white"/></a>
+  <a href="https://abdullahmaqbool.com/"><img src="https://img.shields.io/badge/Portfolio-0f766e?style=for-the-badge&logo=githubpages&logoColor=white"/></a>
   <a href="https://twitter.com/AbdullahM228"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"/></a>
   <a href="https://linktr.ee/abdullahmaqbool22"><img src="https://img.shields.io/badge/Linktree-39E09B?style=for-the-badge&logo=linktree&logoColor=white"/></a>
 </p>
@@ -261,7 +261,7 @@
 
 ## <img src="https://i.postimg.cc/cLDn0tX8/contact-with-me.gif" width="3%"> Community & Content
 
-- ✍️ **Cyber Security Writer** — [My Blog](https://abdullahmaqbool22.github.io) | Writing walkthroughs, research & security insights
+- ✍️ **Cyber Security Writer** — [My Blog](https://abdullahmaqbool.com/) | Writing walkthroughs, research & security insights
 - 🚩 **CTF Challenge Creator** — Freelance | Designing real-world security challenges
 
 ---
